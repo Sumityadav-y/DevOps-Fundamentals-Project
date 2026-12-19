@@ -37,3 +37,11 @@ The website is hosted on an AWS Ubuntu Server.
 - Git and GitHub version control
 - Bash scripting
 - Log monitoring
+
+## Git Workflow
+- Main branch is used for stable project code.
+- Development branch is used for testing new changes.
+- Changes are merged into main after development.## Git Workflow
+- Main branch is used for stable project code.
+- Development branch is used for testing new changes.
+- Changes are merged into main after development.

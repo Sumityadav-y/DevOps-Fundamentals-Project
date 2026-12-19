@@ -1,0 +1,37 @@
+# Linux Log Monitoring & Troubleshooting Report
+
+Project: DevOps Fundamentals Project
+Server: Ubuntu EC2 Instance
+Date: 19 December 2026
+
+## 1. Failed Login Attempts
+- Checked authentication logs using /var/log/auth.log.
+- No confirmed failed login attempts were identified.
+
+## 2. SSH Login Activity
+- Monitored SSH activity using sshd logs.
+- Successful SSH session opened for user ubuntu.
+- Multiple external IP addresses showed connection closed events.
+- Some connections were reset before authentication.
+- No confirmed unauthorized successful login was identified.
+
+## 3. System Errors
+- Amazon SSM Agent reported missing EC2 instance role credentials.
+- Systems Manager reported that the instance management role was not configured.
+- SSM Agent could not retrieve valid EC2 identity credentials.
+
+## 4. Warning Messages
+- Amazon SSM Agent generated repeated credential-related warnings.
+- fwupd reported that /sys/power/mem_sleep could not be accessed.
+
+## 5. Troubleshooting Summary
+- Inspected /var/log/auth.log.
+- Inspected /var/log/syslog.
+- Monitored SSH activity.
+- Identified AWS Systems Manager IAM role configuration issues.
+- Identified firmware update service warnings.
+
+## 6. Conclusion
+Linux system logs were successfully analyzed.
+SSH activities, authentication events, system errors and warning messages were identified.
+Further troubleshooting is required to configure the appropriate IAM role for AWS Systems Manager.
